@@ -30,6 +30,22 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     like.innerHTML = on ? '&#9829;' : '&#9825;';
   }
 
+  // QR code via the goqr.me API (api.qrserver.com), purple on white for reliable scanning
+  const qr = $('pm-qr'), qrImg = $('pm-qr-img'), qrLink = $('pm-qr-link'), qrUrl = $('pm-qr-url');
+  function updateQr(card) {
+    if (card.dataset.qr !== 'true' || !card.dataset.link) {
+      qr.hidden = true;
+      qrImg.removeAttribute('src');
+      return;
+    }
+    const url = card.dataset.link;
+    qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&format=svg&margin=0&ecc=M'
+      + '&color=5A2D82&bgcolor=FFFFFF&data=' + encodeURIComponent(url);
+    qrLink.href = url;
+    qrUrl.textContent = url.replace(/^https?:\/\//, '');
+    qr.hidden = false;
+  }
+
   function open(card) {
     lastFocus = document.activeElement;
     current = card.dataset.project;
@@ -59,6 +75,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       link.removeAttribute('href');
     }
 
+    updateQr(card);
     setLike(liked.has(current));
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');

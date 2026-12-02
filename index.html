@@ -455,7 +455,7 @@
                 </div>
 
                 <div class="fade-up">
-                  <div class="post-card" data-project="7" role="button" tabindex="0" aria-haspopup="dialog" data-link="https://regentesophia.github.io/web_dev/" data-link-label="Go to Site" style="background-color:white; border-radius:20px; overflow:hidden; box-shadow:0 4px 16px rgba(180,140,200,0.12);">
+                  <div class="post-card" data-project="7" data-qr="true" role="button" tabindex="0" aria-haspopup="dialog" data-link="https://regentesophia.github.io/web_dev/" data-link-label="Go to Site" style="background-color:white; border-radius:20px; overflow:hidden; box-shadow:0 4px 16px rgba(180,140,200,0.12);">
                     <div class="d-flex align-items-center gap-2 p-3 flex-wrap" style="border-bottom:1px solid #EEE0FA;">
                       <img src="assets/pfp.jpeg" style="width:32px;height:32px;object-fit:cover;border-radius:50%;border:2px solid #D4B0F0;">
                       <div>
@@ -519,6 +519,15 @@
           <div class="pm-title" id="pm-title"></div>
           <div class="pm-caption" id="pm-caption"></div>
           <div class="pm-tags" id="pm-tags"></div>
+          <div class="pm-qr" id="pm-qr" hidden>
+            <a class="pm-qr-link" id="pm-qr-link" target="_blank" rel="noopener noreferrer" aria-label="Open live site">
+              <img id="pm-qr-img" alt="QR code linking to the live site" width="110" height="110">
+            </a>
+            <div class="pm-qr-text">
+              <div class="pm-qr-title">Scan to visit</div>
+              <div class="pm-qr-url" id="pm-qr-url"></div>
+            </div>
+          </div>
         </div>
         <div class="pm-footer">
           <div class="pm-actions">
