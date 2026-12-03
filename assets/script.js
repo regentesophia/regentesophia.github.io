@@ -13,7 +13,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
-/* ── PROJECT POST MODAL ── */
 (function () {
   const modal = document.getElementById('post-modal');
   if (!modal) return;
@@ -30,7 +29,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     like.innerHTML = on ? '&#9829;' : '&#9825;';
   }
 
-  // QR code via the goqr.me API (api.qrserver.com), purple on white for reliable scanning
   const qr = $('pm-qr'), qrImg = $('pm-qr-img'), qrLink = $('pm-qr-link'), qrUrl = $('pm-qr-url');
   function updateQr(card) {
     if (card.dataset.qr !== 'true' || !card.dataset.link) {

@@ -56,11 +56,9 @@ body { font-family: 'Poppins', sans-serif; background-color: #FFF8F5; margin: 0;
   .stats-row { flex-wrap: wrap; }
 }
 
-/* ── PROJECT CARDS (clickable) ── */
 .post-card[data-project] { cursor: pointer; }
 .post-card[data-project]:focus-visible { outline: 3px solid #D4B0F0; outline-offset: 3px; }
 
-/* ── POST MODAL ── */
 .post-modal { position: fixed; inset: 0; z-index: 2000; display: flex; align-items: center; justify-content: center; padding: 24px; visibility: hidden; opacity: 0; transition: opacity 0.25s ease, visibility 0.25s; }
 .post-modal.open { visibility: visible; opacity: 1; }
 .post-modal-backdrop { position: absolute; inset: 0; background: rgba(60, 30, 90, 0.55); backdrop-filter: blur(4px); }
@@ -100,7 +98,6 @@ body.modal-open { overflow: hidden; }
   .pm-header { padding-right: 18px; }
 }
 
-/* ── POST MODAL QR ── */
 .pm-qr { display: flex; align-items: center; gap: 14px; margin-top: 18px; padding: 12px; background: linear-gradient(135deg, #FDE8F4, #D8ECFF); border: 1px solid #F9C6DE; border-radius: 16px; }
 .pm-qr[hidden] { display: none; }
 .pm-qr-link { flex-shrink: 0; display: block; line-height: 0; padding: 8px; background: white; border: 2px solid #D4B0F0; border-radius: 12px; transition: transform 0.2s, box-shadow 0.2s; }
